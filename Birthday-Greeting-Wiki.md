@@ -1,27 +1,3 @@
-# System Design
-
-- [System Design](#system-design)
-  - [Summary](#summary)
-  - [Assumption](#assumption)
-  - [Feature expectations](#feature-expectations)
-  - [Estimations](#estimations)
-  - [High Level Design](#high-level-design)
-    - [Solution A - Brute force (No additional entry)](#solution-a---brute-force-no-additional-entry)
-      - [Steps](#steps)
-      - [Analysis](#analysis)
-    - [Solution B - Additional entries](#solution-b---additional-entries)
-      - [Steps](#steps-1)
-      - [Analysis](#analysis-1)
-    - [Solution C - Pre-process](#solution-c---pre-process)
-      - [Steps](#steps-2)
-      - [Analysis](#analysis-2)
-  - [Architecture / Detail Design](#architecture--detail-design)
-    - [Why serverless?](#why-serverless)
-    - [Why golang?](#why-golang)
-    - [Database Design](#database-design)
-    - [Error handling](#error-handling)
-    - [Testing](#testing)
-
 ## Summary
 
 This is the system design of Line interview project. For development / deployment / testing details, check the README.md.
