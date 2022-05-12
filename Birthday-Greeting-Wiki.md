@@ -109,8 +109,8 @@ The project is using infrastructure-as-code philosophy and its architecture is d
 - Dev speed: developers can focus on service itself (instead of infrastructure)
 
 ### Why Lambda (function as a service)?
-- cost: Pay by runtime, which is natural fit to common restful web-service (this project).
-- [scalability](https://www.vladionescu.me/posts/scaling-containers-on-aws-in-2022/): Lambda is the highest scalability within AWS.
+- Cost: Pay by runtime, which is natural fit to common restful web-service (this project).
+- [Scalability](https://www.vladionescu.me/posts/scaling-containers-on-aws-in-2022/): Lambda is the highest scalability within AWS.
 
 ### Why golang?
 - performance on multi-threading
