@@ -103,10 +103,12 @@ Considering the real-world product, Solution C is optimal. However, we choose So
 The project is using infrastructure-as-code philosophy and its architecture is defined in CloudFormation (template.yaml). A custom domain name can be added in front of API gateway.
 
 ### Why serverless?
-- infrastructure as code
-- scalability
-- cost
+- flexibility
 - dev speed
+
+### Why Lambda (function as a service)?
+- cost
+- [scalability](https://www.vladionescu.me/posts/scaling-containers-on-aws-in-2022/)
 
 ### Why golang?
 - performance
