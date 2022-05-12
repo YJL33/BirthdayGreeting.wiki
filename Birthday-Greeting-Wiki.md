@@ -105,16 +105,16 @@ Considering the real-world product, Solution C is optimal. However, we choose So
 The project is using infrastructure-as-code philosophy and its architecture is defined in CloudFormation (template.yaml). A custom domain name can be added in front of API gateway.
 
 ### Why serverless?
-- flexibility
-- dev speed
+- Flexibility: by putting the service with the container, we won't be limited to any cloud providers.
+- Dev speed: developers can focus on service itself (instead of infrastructure)
 
 ### Why Lambda (function as a service)?
-- cost
-- [scalability](https://www.vladionescu.me/posts/scaling-containers-on-aws-in-2022/)
+- cost: Pay by runtime, which is natural fit to common restful web-service (this project).
+- [scalability](https://www.vladionescu.me/posts/scaling-containers-on-aws-in-2022/): Lambda is the highest scalability within AWS.
 
 ### Why golang?
-- performance
-- other candidates (Python, NodeJS, Java)
+- performance on multi-threading
+- compare with other candidates (Python, NodeJS, Java)
 
 ### Database Design
 
