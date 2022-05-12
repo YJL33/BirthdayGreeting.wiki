@@ -6,10 +6,7 @@ All estimations are made based on real product. Any assumptions that made in ord
 
 I choose [Solution B](#solution-b---additional-entries) as the final design.
 
-## Assumption
-
-1. The number of records that fits the criteria in DB won't break the size limit of RESTful API response.
-2. The number of records that fits the criteria in DB doesn't require batch operation (In other word, all required information can be completed within one transaction/query/scan).
+Under certain [Asssmptions](#assumptions), [Estimations](#estimations) and some Options are made. Check [Architecture](#architecture) section to see more details and why certain choices are made.
 
 ## Feature expectations
 
@@ -22,6 +19,11 @@ As required, we have the birthday-greeting API with 6 different versions:
 * Version 4: Simple Message with full name
 * Version 5: Simple Message but database changes. Please choose another way to persist your member data
 * Version 6: Simple Message but different output data format. Please choose another output data format
+
+## Assumptions
+
+1. The number of records that fits the criteria in DB won't break the size limit of RESTful API response.
+2. The number of records that fits the criteria in DB doesn't require batch operation (In other word, all required information can be completed within one transaction/query/scan).
 
 ## Estimations
 
