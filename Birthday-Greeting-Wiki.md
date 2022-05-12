@@ -6,7 +6,7 @@ All estimations are made based on real product. Any assumptions that made in ord
 
 I choose [Solution B](#solution-b---additional-entries) as the final design.
 
-Under certain [Asssmptions](#assumptions), [Estimations](#estimations) and some Options are made. Check [Architecture](#architecture) section to see more details and why certain choices are made.
+Under certain [Asssmptions](#assumptions), [Estimations](#estimations) and some [Options](#high-level-design) are made. Check [Architecture/Detail Design](#architecture) section to see more details and why certain choices are made.
 
 ## Feature expectations
 
