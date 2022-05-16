@@ -1,6 +1,6 @@
 ## Summary
 
-This is the system design of Line interview project. For development / deployment / testing details, check the README.md.
+This is the system design of a testing project. For development / deployment / testing details, check the README.md.
 
 All estimations are made based on real product. Any assumptions that made in order to simplify the problem but contradicts with the estimation will be discussed.
 
