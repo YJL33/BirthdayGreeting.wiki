@@ -31,7 +31,7 @@ As required, we have the birthday-greeting API with 6 different versions:
 2. Latency expectation: the lower the better
 3. Read/Write ratio: NO writing to DB. **However, depeneding on the design, we'll do either Query of Scan of whole DB.**
 4. Storage estimation: 
-   * Line has 84m active users in 2020. 
+   * App has 84m active users in 2020. 
    * Divided by 365, we has 230k users per day.
    * Estimated size of each record: 200 byte
    * DB size: 16.8G
@@ -48,7 +48,7 @@ Given examples are shown below.
 ```json
 {
     "dateOfBirth": "1985/8/8",
-    "email": "robert.yen@linecorp.com",
+    "email": "robert.yen@xxx.com",
     "firstName": "Robert",
     "gender": "M",
     "id": "1",
