@@ -105,7 +105,7 @@ Considering the real-world product, Solution C is optimal. However, we choose So
 The project is using infrastructure-as-code philosophy and its architecture is defined in CloudFormation (template.yaml). A custom domain name can be added in front of API gateway.
 
 AWS is heavily used in this project. The components can be refer to:
-![Imgur](https://imgur.com/h0mkGiW)
+[Here](https://git.toptal.com/screening/yunjunle/-/wikis/uploads/c9774464520a75c7e9f69be42ce60c79/architecture.png)
 
 
 ### Why serverless?
