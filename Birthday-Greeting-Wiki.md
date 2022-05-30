@@ -104,6 +104,9 @@ Considering the real-world product, Solution C is optimal. However, we choose So
 
 The project is using infrastructure-as-code philosophy and its architecture is defined in CloudFormation (template.yaml). A custom domain name can be added in front of API gateway.
 
+AWS is heavily used in this project. The components can be refer to:
+![this](https://git.toptal.com/screening/yunjunle/-/wikis/uploads/c9774464520a75c7e9f69be42ce60c79/architecture.png)
+
 ### Why serverless?
 - Flexibility: by putting the service with the container, we won't be limited to any cloud providers.
 - Dev speed: developers can focus on service itself (instead of infrastructure)
